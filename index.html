@@ -2302,7 +2302,7 @@
           sub.textContent = "The current parts list could not be loaded. Please try again later.";
         });
 
-      var RECENTLY_SOLD_URL = "data:application/json;base64,WwogewogICJpdGVtX25vIjogIjMwMCIsCiAgImRlc2NyaXB0aW9uIjogIkZST05UIEZFTkRFUiwgVEFJTCBQTEFTVElDUyBBTkQgVEFJTCBMSUdIVCIsCiAgImRhdGVfc29sZCI6ICIyMDI2LTExLTI5IiwKICAiZGF0ZV9zb2xkX2Rpc3BsYXkiOiAiTm92IDI5IgogfSwKIHsKICAiaXRlbV9ubyI6ICIyNjUiLAogICJkZXNjcmlwdGlvbiI6ICJGVUVMIFBVTVAiLAogICJkYXRlX3NvbGQiOiAiMjAyNi0xMS0yNCIsCiAgImRhdGVfc29sZF9kaXNwbGF5IjogIk5vdiAyNCIKIH0sCiB7CiAgIml0ZW1fbm8iOiAiMjY0IiwKICAiZGVzY3JpcHRpb24iOiAiRUNVIiwKICAiZGF0ZV9zb2xkIjogIjIwMjYtMTEtMjIiLAogICJkYXRlX3NvbGRfZGlzcGxheSI6ICJOb3YgMjIiCiB9Cl0=";
+      var RECENTLY_SOLD_URL = "data:application/json;base64,WwogewogICJpdGVtX25vIjogIjMwMCIsCiAgImRlc2NyaXB0aW9uIjogIkZST05UIEZFTkRFUiwgVEFJTCBQTEFTVElDUyBBTkQgVEFJTCBMSUdIVCIsCiAgImRhdGVfc29sZCI6ICIyMDI2LTExLTI5IiwKICAiZGF0ZV9zb2xkX2Rpc3BsYXkiOiAiTm92IDI5IgogfSwKIHsKICAiaXRlbV9ubyI6ICIyNjUiLAogICJkZXNjcmlwdGlvbiI6ICJGVUVMIFBVTVAiLAogICJkYXRlX3NvbGQiOiAiMjAyNi0xMS0yNCIsCiAgImRhdGVfc29sZF9kaXNwbGF5IjogIk5vdiAyNCIKIH0KXQ==";
       fetch(RECENTLY_SOLD_URL)
         .then(function (response) {
           if (!response.ok) throw new Error("Recently sold could not be loaded.");
